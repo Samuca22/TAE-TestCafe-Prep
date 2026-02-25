@@ -1,0 +1,24 @@
+{
+  "name": "tae-testcafe-prep",
+  "version": "1.0.0",
+  "description": "Project to explore and better prepare for QA automation engineer vacancies focusing in:\r - Studying the automation framework design with practical examples using TestCafe\r - Studying and implementing a CI/CD pipelines",
+  "main": "index.js",
+  "scripts": {
+    "test:login": "testcafe chrome tests/pom/tests/LoginTests.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Samuca22/TAE-TestCafe-Prep.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Samuca22/TAE-TestCafe-Prep/issues"
+  },
+  "homepage": "https://github.com/Samuca22/TAE-TestCafe-Prep#readme",
+  "dependencies": {
+    "testcafe": "^3.7.4"
+  }
+}
