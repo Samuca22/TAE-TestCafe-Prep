@@ -27,7 +27,7 @@ test.skip('TC02: Invalid email format', async t => {
 
 //TC03: Incorrect email and password
 test('TC03: Incorrect email and password', async t => {
-
+    
     await LoginPage.setEmail('incorrect_email@gmail.com');
     await LoginPage.setPassword('IncorrectPassword');
 
@@ -39,12 +39,11 @@ test('TC03: Incorrect email and password', async t => {
 
 //TC04: Successful login
 test('TC04: Successful login', async t => {
-    // Step 1 - Enter valid email and password
     await LoginPage.setEmail('practice@qabrains.com');
     await LoginPage.setPassword('Password123');
 
     await LoginPage.clickLogin();
 
     await t.wait(2000);
-    await t.expect(await StorePage.headerButton.child('span').withExactText('practice@qabrains.com').exists).ok();
+    await t.expect(await StorePage.getLoggedInUser()).eql('practice@qabrains.com');
 });
